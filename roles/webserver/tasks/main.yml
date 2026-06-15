@@ -1,0 +1,31 @@
+---
+- name: Install Nginx
+  apt:
+    name: nginx
+    state: present
+    update_cache: yes
+
+- name: Remove default Nginx page
+  file:
+    path: /var/www/html/index.nginx-debian.html
+    state: absent
+
+- name: Remove old website files
+  file:
+    path: /var/www/html
+    state: directory
+    recurse: yes
+
+- name: Copy Next.js static site
+  copy:
+    src: out/
+    dest: /var/www/html/
+    owner: www-data
+    group: www-data
+    mode: '0755'
+
+- name: Restart Nginx
+  service:
+    name: nginx
+    state: restarted
+    enabled: yes

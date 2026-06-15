@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Ansible
+*.retry
+*.tmp
+*.swp
+*.swo
+*~
+.ansible/
+roles/.cache/
+
+# SSH & Vault
+*.pem
+*.pub
+*.key
+.vault_pass
+vault_pass
+
+# IDE & Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+*.pid
+
+# Local overrides
+local_settings.py
+ansible-local.cfg
+inventory/hosts.local
+vars/local.yml
+
+# Temporary files
+*.bak
+*.backup
+*.tmp
+*.temp
+
+# Sensitive data
+secrets.yml
+credentials.yml
+passwords.yml

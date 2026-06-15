@@ -1,0 +1,13 @@
+---
+- name: Install MySQL Server
+  apt:
+    name: mysql-server
+    state: present
+    update_cache: yes
+  notify: Restart MySQL
+
+- name: Ensure MySQL running
+  service:
+    name: mysql
+    state: started
+    enabled: yes
